@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        #contents, #circle, #features{
+            display: inline-block;
+            position: absolute;
+            padding: 20px;
+        }
+        #contents{
+            position: absolute;
+            left: 0px;
+            font-size: large;
+            left: 50px;
+            color: white;
+            top: 70px;
+            gap: 20px;
+        }
+        #circle{
+            right: 40px;
+            top: 70px;
+            border: 1px solid rgb(200, 134, 116);
+            background-color: bisque;
+            width: 150px;
+            height: 150px;
+            border-radius: 250px;
+            box-sizing: border-box;
+        }
+        .offer{
+            position: relative;
+            top: 20px;
+            right: 0px;
+            text-align: center;
+            color: rgb(96, 17, 17);
+        }
+        #features{
+            right: 40px;
+            top: 250px;
+            width: 200px;
+            border: 1px solid rgb(141, 90, 75);
+            border-radius: 20px;
+            color: rgb(96, 17, 17);
+            background-color: bisque;
+        }
+        #features p{
+            position: relative;
+            left: 25px;
+        }
+        li{
+            
+            left: 0px;
+        }
+        button{
+            background-color: orange;
+            color: white;
+            border-radius: 15px;
+            border: 1px solid white;
+            padding: 10px;
+        }
+        
+        #bake{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        #parent{
+            height: 70vh;
+            background-image: url("../assests/cupcake2.jpe");
+            
+            width: 100%;
+            background-position: center;
+            background-size: cover;
+            box-sizing: border-box;
+        }
+        .splcards{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-left: 80px;
+            padding: 10px;
+        }
+        .cards{
+            width: 80%;
+            height: 300px;
+            justify-items: center;
+            border: 1px solid rgba(151, 20, 20, 0.55);
+            padding: 10px;
+            background-color: rgba(163, 31, 31, 0.317);
+            border-radius: 20px;
+            
+            
+        }
+        .cards img{
+            width: 100%;
+            height: 80%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        .cards p{
+            font-size: 32px;
+            color: antiquewhite;
+        }
+        .cards:hover{
+            background-color: burlywood;
+            color: brown;
+        }
+        .logo img{
+            width: 50px;
+            height: 50px;
+            border-radius: 50px;
+            object-fit: cover;
+        }
+        nav{
+            display: flex;
+            background-color: rgba(107, 46, 27, 0.731);
+            box-sizing: border-box;
+        }
+        .logo{
+            display: flex;
+            align-items: center;
+            width: 20%;
+            box-sizing: border-box;
+            color: antiquewhite;
+        }
+        .menu{
+            width: 50%;
+            box-sizing: border-box;
+            padding-top: 10px;
+            padding-right: 30px;
+        }
+        .menu ul{
+            display: flex;
+            gap: 40px;
+            justify-content: space-around;
+            align-items: flex-end;
+        }
+        .menu ul li{
+            font-size: 30px;
+            color: antiquewhite;
+            
+        }
+        /* .menu ul li:hover{
+            background-color: burlywood;
+            color: brown;
+        } */
+        @media (min-width:577px) and (max-width:768px) {
+            .splcards{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-left: 80px;
+            padding: 10px;
+            
+        }
+        .menu{
+                display: none;
+        }
+        #contents, #circle, #features{
+            display: block;
+        }
+        
+        
+        }
+        @media (max-width: 576px){
+            .splcards{
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 20px;
+            margin-left: 80px;
+            padding: 10px;
+        }
+        .menu{
+                display: none;
+        }
+        #contents, #circle, #features{
+            display: block;
+            position: absolute;
+        }
+        }
+        body{
+            background-color: rgb(111 29 1);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .search-bar{
+            margin-top: 10px;
+            width: 300px;
+            background-color: antiquewhite;
+            display: inline-block;
+            box-sizing: border-box;
+        }
+        .search{
+            width: 30%;
+        }
+        footer{
+            background-color: rgb(83, 14, 14);
+        }
+        .foot-note{
+            display: inline-block;
+            color: antiquewhite;
+            
+            width: 33%;
+            box-sizing: border-box;
+            text-align: center;
+            font-size: 30px;
+            
+        }
+        .foot-note p{
+            padding: 20px;
+
+        }
+        .foot-note ul li{
+            padding: 10px;
+        }
+        .about-parent{
+            text-align: center;
+            color: antiquewhite;
+            height: 50vh;
+            box-sizing: border-box;
+        }
+        .about-parent h1{
+            padding: 20px;
+            
+        }
+        .about-parent p{
+            font-size: 30px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="nav1" class="logo">
+                <i class="fa-solid fa-cake-candles"></i>
+                <p style="font-size: 30px;">Home Bakery</p>
+            </div>
+            <div id="nav3" class="search">
+                <input type="search" class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </div>
+            <div id="nav2" class="menu">
+                <ul type="none">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Products</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div id="parent">
+        
+        <div id="contents">
+            <p id="bake"><i><i class="fa-solid fa-grip-lines"></i>Freshly Baked<i class="fa-solid fa-grip-lines"></i></i></p>
+            <br>
+            <h1>Sweet Moments <br>Everyday</h1>
+            <br>
+            <h5>From classic treats to special creations, <br>we bake happiness into every bite</h5>
+            <br>
+            <button id="shop">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div id="circle">
+            <p id="special" class="offer"><i class="fa-solid fa-heart"></i><br><b>Special Offer</b></p>
+            <p id="off" class="offer">Get 20% OFF on Cakes</p>
+        </div>
+        <div id="features">
+            <p><i class="fa-solid fa-cake-candles"></i> <br><b>Our Specialities</b></p>
+            <ul type="none">
+                <li><i class="fa-solid fa-check"></i>   Cakes</li>
+                <li><i class="fa-solid fa-check"></i>   CupCakes</li>
+                <li><i class="fa-solid fa-check"></i>   Cookies</li>
+                <li><i class="fa-solid fa-check"></i>   Pastries</li>
+            </ul>
+        </div>
+        
+        
+    </div>
+    <div class="about-parent">
+        <h1>About Us</h1>
+        <p>We sell authentic dishes from day to day Honey cakes to trending Kunafa Cakes.</p>
+        <p>We update our inventory every month, which allows us to create and introduce all kinds of desserts and pasteries!</p>
+
+    </div>
+    <hr size="2px">
+    <h1 style="text-align: center; color: antiquewhite; padding: 20px;">Our Signature Dishes</h1>
+    <div class="splcards">
+        
+            <div id="card1" class="cards">
+                
+                <img src="../assests/brownie.webp" alt="">
+                <p>Brownie</p>
+            </div>
+            <div id="card2" class="cards">
+                
+                <img src="../assests/matildaCake.webp" alt="">
+                <p>Matilda Cake</p>
+            </div>
+            <div id="card3" class="cards">
+                <img src="../assests/cookies.webp" alt="">
+                <p>Cookies</p>
+            </div>
+            <div id="card4" class="cards">
+                <img src="../assests/kunafa.webp" alt="">
+                <p>Kunafas</p>
+            </div>
+            <div id="card5" class="cards">
+                <img src="../assests/weddingCake.webp" alt="">
+                <p>Wedding Cakes</p>
+            </div>
+            <div id="card6" class="cards">
+                <img src="../assests/chocoCupcake.webp" alt="">
+                <p>Cupcakes</p>
+            </div>
+
+    </div>
+    <footer>
+        <div class="foot-note">
+            <b><p>Get to Know US</p></b>
+            <ul class="list1" id="" type="none">
+                <li><i class="fa-solid fa-circle-info"></i> About</li>
+                <li><i class="fa-solid fa-briefcase"></i> Careers</li>
+                <li><i class="fa-solid fa-blog"></i> Blogs</li>
+            </ul>
+        </div>
+        <div class="foot-note">
+            <b><p>Connect with US</p></b>
+            <ul class="list2" id="" type="none">
+                <li><i class="fa-brands fa-facebook"></i> Facebook</li>
+                <li><i class="fa-brands fa-instagram"></i> Instagram</li>
+                <li><i class="fa-brands fa-square-x-twitter"></i> Twitter</li>
+            </ul>
+        </div>
+        <div class="foot-note">
+            <b><p>Customer Support</p></b>
+            <ul class="list3" id="" type="none">
+                <li><i class="fa-solid fa-message"></i> Chat</li>
+                <li><i class="fa-solid fa-phone"></i> Call</li>
+                <li><i class="fa-solid fa-envelope"></i> Email</li>
+            </ul>
+        </div>
+        
+    </footer>
+</body>
+</html>
