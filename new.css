@@ -1,0 +1,720 @@
+:root {
+    /* LIGHT THEME */
+    --bg-primary: #F7F0E5;
+    --bg-secondary: #FFFAF3;
+    --bg-tertiary: #EDE1D1;
+
+    --text-primary: #30201D;
+    --text-secondary: #765B50;
+
+    --accent-primary: #702D3B;
+    --accent-secondary: #B99A70;
+
+    --border-primary: #DDCDBB;
+
+    --btn-bg: #702D3B;
+    --btn-text: #F7F0E5;
+
+    --card-bg: #FFFAF3;
+}
+
+[data-theme="dark"] {
+    /* DARK THEME */
+    --bg-primary: #26191B;
+    --bg-secondary: #352326;
+    --bg-tertiary: #493037;
+
+    --text-primary: #F7F0E5;
+    --text-secondary: #D6C1B0;
+
+    --accent-primary: #C17A83;
+    --accent-secondary: #B99A70;
+
+    --border-primary: #594044;
+
+    --btn-bg: #F7F0E5;
+    --btn-text: #702D3B;
+
+    --card-bg: #352326;
+}
+
+body{
+    color: var(--text-primary);
+    overflow-x: clip;
+    background-color: var(--accent-primary);
+}
+html{
+    overflow-x: clip;
+    scroll-padding-top: 100px;
+}
+
+header{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    z-index: 100;
+}
+
+.previous-nav{
+    height: 70px;
+    background-color: var(--accent-primary);
+    padding: 10px;
+}
+.previous-nav img{
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.previous-nav a{
+    text-decoration: none;
+    color: black;
+}
+.previous-nav2 button{
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+    padding: 10px;
+    border-radius: 20px;
+}
+.delivery-type{
+    /* background-color: var(--bg-tertiary); */
+    color: var(--text-primary);
+    padding: 10px;
+    
+}
+.search-bar{
+    border-radius: 20px;
+    background-color: var(--bg-tertiary);
+    width: 90%;
+    height: 40px;
+}
+.fa-magnifying-glass{
+    color: var(--bg-tertiary);
+}
+
+.nav-border {
+    width: 20%;
+    height: calc(100vh - 70px);
+    position: sticky;
+    top: 70px;
+    align-self: flex-start;
+    overflow-y: auto;
+    border-right: 3px solid var(--accent-secondary);
+    scrollbar-width: none; 
+}
+
+nav {
+    width: 100%;
+    position: static;
+    color: white;
+}
+
+.nav-border::-webkit-scrollbar {
+    display: none;
+}
+.nav-border{
+    border-right: 3px solid var(--accent-secondary);
+}
+nav a{
+    color: white;
+}
+nav a:hover{
+    background-color: var(--border-primary);
+    color: black;
+}
+.veg{
+    color: green;
+    font-size: 30px;
+}
+.non-veg{
+    color: red;
+    font-size: 30px;
+}
+
+.itemss{
+    border: 2px solid var(--bg-secondary);
+    background-color: var(--accent-secondary);
+    border-radius: 20px;
+    width: 45%;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+
+}
+.invi-itemss{
+    border: 2px solid var(--bg-secondary);
+    background-color: var(--accent-secondary);
+    border-radius: 20px;
+    width: 45%;
+    margin-top: 20px;
+    margin-left: 20px;
+    opacity: 0;
+}
+.add{
+    border-radius: 20px;
+    background-color: var(--bg-primary);
+    padding: 5px;
+}
+p{
+    font-weight: 600;
+    padding: 0 10px 0 10px;
+}
+.nav-link.active {
+    background-color: var(--accent-secondary);
+    color: var(--text-primary);
+    border-radius: 8px;
+}
+
+.bg-image{
+    background: url(assests/plum_cake.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.combos{
+    background: url(assests/combos.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.chocolate-cake{
+    background: url(assests/cakes.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.biscoff-cake{
+    background: url(assests/biscoff_cake.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.truffle-cake{
+    background: url(assests/truffle_cake.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.black-forest{
+    background: url(assests/black_forest.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.truffle-pastry{
+    background: url(assests/truffle_pastry.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.cookie-brownie{
+    background: url(assests/cookie_brownie.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.brownie{
+    background: url(assests/chocochip.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.brownie-bites{
+    background: url(assests/brownie_bites.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.cupcakes{
+    background: url(assests/cupcakes.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.choco-cupcakes{
+    background: url(assests/chocoCupcake.webp);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.vanilla{
+    background: url(assests/vanilla.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.assorted{
+    background: url(assests/assorted.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.sandwiches{
+    background: url(assests/sandwich.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.croissant{
+    background: url(assests/croissanr.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.muffin{
+    background: url(assests/muffins.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.danish{
+    background: url(assests/danish.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.banana{
+    background: url(assests/banana.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.pound{
+    background: url(assests/pound_cakew.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.mawa{
+    background: url(assests/mawa.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.capybara{
+    background: url(assests/capybara.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.fruit{
+    background: url(assests/fruit.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.chococookie{
+    background: url(assests/cookies.webp);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.jam-cookie{
+    background: url(assests/jam.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.assorted-cookie{
+    background: url(assests/assorted_cookie.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.brownie-hamper{
+    background: url(assests/brownie_hamper.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.bouquet{
+    background: url(assests/bouquet.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.bread{
+    background: url(assests/bread.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.wheat-bread{
+    background: url(assests/wheat_bread.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.choco-milk{
+    background: url(assests/choco_milkshake.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.rose{
+    background: url(assests/rosemilk.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.badam{
+    background: url(assests/badam.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.candles{
+    background: url(assests/candles.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.topper1{
+    background: url(assests/bday_topper.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.topper2{
+    background: url(assests/anniversary_topper.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.white{
+    background: url(assests/white.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.black{
+    background: url(assests/dark.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.milk{
+    background: url(assests/milk.jpe);
+    width: 30%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 150px;
+    margin-top: -30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 10px;
+}
+.w-70{
+    width: 70%;
+}
+.w-30{
+    width: 30%;
+}

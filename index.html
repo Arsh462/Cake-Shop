@@ -3,351 +3,293 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sales</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <style>
-        *{
-            margin: 0px;
-            padding: 0px;
-        }
-        
-        #contents, #circle, #features{
-            display: inline-block;
-            position: absolute;
-            padding: 20px;
-        }
-        #contents{
-            position: absolute;
-            left: 0px;
-            font-size: large;
-            left: 50px;
-            color: white;
-            top: 70px;
-            gap: 20px;
-        }
-        #circle{
-            right: 40px;
-            top: 70px;
-            border: 1px solid rgb(200, 134, 116);
-            background-color: bisque;
-            width: 150px;
-            height: 150px;
-            border-radius: 250px;
-            box-sizing: border-box;
-        }
-        .offer{
-            position: relative;
-            top: 20px;
-            right: 0px;
-            text-align: center;
-            color: rgb(96, 17, 17);
-        }
-        #features{
-            right: 40px;
-            top: 250px;
-            width: 200px;
-            border: 1px solid rgb(141, 90, 75);
-            border-radius: 20px;
-            color: rgb(96, 17, 17);
-            background-color: bisque;
-        }
-        #features p{
-            position: relative;
-            left: 25px;
-        }
-        li{
-            
-            left: 0px;
-        }
-        button{
-            background-color: orange;
-            color: white;
-            border-radius: 15px;
-            border: 1px solid white;
-            padding: 10px;
-        }
-        
-        #bake{
-            font-family: Arial, Helvetica, sans-serif;
-            text-align: center;
-        }
-        #parent{
-            height: 70vh;
-            background-image: url("../assests/cupcake2.jpe");
-            
-            width: 100%;
-            background-position: center;
-            background-size: cover;
-            box-sizing: border-box;
-        }
-        .splcards{
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin-left: 80px;
-            padding: 10px;
-        }
-        .cards{
-            width: 80%;
-            height: 300px;
-            justify-items: center;
-            border: 1px solid rgba(151, 20, 20, 0.55);
-            padding: 10px;
-            background-color: rgba(163, 31, 31, 0.317);
-            border-radius: 20px;
-            
-            
-        }
-        .cards img{
-            width: 100%;
-            height: 80%;
-            object-fit: cover;
-            border-radius: 20px;
-        }
-        .cards p{
-            font-size: 32px;
-            color: antiquewhite;
-        }
-        .cards:hover{
-            background-color: burlywood;
-            color: brown;
-        }
-        .logo img{
-            width: 50px;
-            height: 50px;
-            border-radius: 50px;
-            object-fit: cover;
-        }
-        nav{
-            display: flex;
-            background-color: rgba(107, 46, 27, 0.731);
-            box-sizing: border-box;
-        }
-        .logo{
-            display: flex;
-            align-items: center;
-            width: 20%;
-            box-sizing: border-box;
-            color: antiquewhite;
-        }
-        .menu{
-            width: 50%;
-            box-sizing: border-box;
-            padding-top: 10px;
-            padding-right: 30px;
-        }
-        .menu ul{
-            display: flex;
-            gap: 40px;
-            justify-content: space-around;
-            align-items: flex-end;
-        }
-        .menu ul li{
-            font-size: 30px;
-            color: antiquewhite;
-            
-        }
-        /* .menu ul li:hover{
-            background-color: burlywood;
-            color: brown;
-        } */
-        @media (min-width:577px) and (max-width:768px) {
-            .splcards{
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-            margin-left: 80px;
-            padding: 10px;
-            
-        }
-        .menu{
-                display: none;
-        }
-        #contents, #circle, #features{
-            display: block;
-        }
-        
-        
-        }
-        @media (max-width: 576px){
-            .splcards{
-            display: grid;
-            grid-template-columns: repeat(1, 1fr);
-            gap: 20px;
-            margin-left: 80px;
-            padding: 10px;
-        }
-        .menu{
-                display: none;
-        }
-        #contents, #circle, #features{
-            display: block;
-            position: absolute;
-        }
-        }
-        body{
-            background-color: rgb(111 29 1);
-            font-family: Arial, Helvetica, sans-serif;
-        }
-        .search-bar{
-            margin-top: 10px;
-            width: 300px;
-            background-color: antiquewhite;
-            display: inline-block;
-            box-sizing: border-box;
-        }
-        .search{
-            width: 30%;
-        }
-        footer{
-            background-color: rgb(83, 14, 14);
-        }
-        .foot-note{
-            display: inline-block;
-            color: antiquewhite;
-            
-            width: 33%;
-            box-sizing: border-box;
-            text-align: center;
-            font-size: 30px;
-            
-        }
-        .foot-note p{
-            padding: 20px;
 
-        }
-        .foot-note ul li{
-            padding: 10px;
-        }
-        .about-parent{
-            text-align: center;
-            color: antiquewhite;
-            height: 50vh;
-            box-sizing: border-box;
-        }
-        .about-parent h1{
-            padding: 20px;
-            
-        }
-        .about-parent p{
-            font-size: 30px;
-            padding: 20px;
-        }
-    </style>
+    <!-- font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- getbootstrap link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="index.css">
+    <title>Maison de Pastry</title>
 </head>
 <body>
     <header>
-        <nav>
-            <div id="nav1" class="logo">
-                <i class="fa-solid fa-cake-candles"></i>
-                <p style="font-size: 30px;">Home Bakery</p>
+        <div class="header-offer">
+            <span class="p1"><b>Upto 200rs off</b> on the First Order. T&C Apply</span>
+            <span class="p2"><i class="fa-solid fa-location-dot"></i>Our Stores</span>
+            <span class="p3"><i class="fa-solid fa-phone"></i><a href="tel:+9180722xxxxx">80722xxxxx</a></span>
+        </div>
+        <div class="d-flex justify-content-evenly align-items-center previous-nav">
+            <a href="#"><img src="assests/logocolor.png" alt=""></a>
+            <div><input type="search" class="search-bar"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div class="delivery-type">
+                <span><button><i class="fa-solid fa-location-dot"></i>Deliver to</button></span>
+                <span><button>Order Type</button></span>
             </div>
-            <div id="nav3" class="search">
-                <input type="search" class="search-bar">
-                <i class="fa-solid fa-magnifying-glass"></i>
+            <div class="previous-nav2">
+                <a href="login.html"></a><button><i class="fa-solid fa-user"></i> Login</button></a>
+                <button><i class="fa-solid fa-cart-shopping"></i> Cart</button>
+            </div>
+        </div>
+        
+        <div class="nav-overflow" data-bs-toggle="nav-overflow" data-bs-collapse-below="md" id="navbar-example2">
+            <ul class="nav nav-underline">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home-section">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#about-section">About Us</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#products-section">Products</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#contact-section">Contact</a>
+                </li>
+            </ul>
+        </div>
+    
 
-            </div>
-            <div id="nav2" class="menu">
-                <ul type="none">
-                    <li>Home</li>
-                    <li>About</li>
-                    <li>Products</li>
-                    <li>Contact Us</li>
-                </ul>
-            </div>
-        </nav>
     </header>
-    <div id="parent">
-        
-        <div id="contents">
-            <p id="bake"><i><i class="fa-solid fa-grip-lines"></i>Freshly Baked<i class="fa-solid fa-grip-lines"></i></i></p>
-            <br>
-            <h1>Sweet Moments <br>Everyday</h1>
-            <br>
-            <h5>From classic treats to special creations, <br>we bake happiness into every bite</h5>
-            <br>
-            <button id="shop">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
-        </div>
-        <div id="circle">
-            <p id="special" class="offer"><i class="fa-solid fa-heart"></i><br><b>Special Offer</b></p>
-            <p id="off" class="offer">Get 20% OFF on Cakes</p>
-        </div>
-        <div id="features">
-            <p><i class="fa-solid fa-cake-candles"></i> <br><b>Our Specialities</b></p>
-            <ul type="none">
-                <li><i class="fa-solid fa-check"></i>   Cakes</li>
-                <li><i class="fa-solid fa-check"></i>   CupCakes</li>
-                <li><i class="fa-solid fa-check"></i>   Cookies</li>
-                <li><i class="fa-solid fa-check"></i>   Pastries</li>
-            </ul>
-        </div>
-        
-        
-    </div>
-    <div class="about-parent">
-        <h1>About Us</h1>
-        <p>We sell authentic dishes from day to day Honey cakes to trending Kunafa Cakes.</p>
-        <p>We update our inventory every month, which allows us to create and introduce all kinds of desserts and pasteries!</p>
 
-    </div>
-    <hr size="2px">
-    <h1 style="text-align: center; color: antiquewhite; padding: 20px;">Our Signature Dishes</h1>
-    <div class="splcards">
-        
-            <div id="card1" class="cards">
-                
-                <img src="../assests/brownie.webp" alt="">
-                <p>Brownie</p>
+    <section data-bs-spy="scroll" data-bs-target="#navbar-example2">
+        <div class="home" id="home-section">
+            <div class="slides">
+                <img src="assests/home2.png" class="slide active">
+                <img src="assests/pastry_home1.png" class="slide">
+                <img src="assests/tiramisu_home.png" class="slide">
             </div>
-            <div id="card2" class="cards">
-                
-                <img src="../assests/matildaCake.webp" alt="">
-                <p>Matilda Cake</p>
+        </div>
+
+        <div class="about" id="about-section">
+            <div class="">
+                <h3>------Freshly Baked!!!--------</h3>
             </div>
-            <div id="card3" class="cards">
-                <img src="../assests/cookies.webp" alt="">
-                <p>Cookies</p>
-            </div>
-            <div id="card4" class="cards">
-                <img src="../assests/kunafa.webp" alt="">
-                <p>Kunafas</p>
-            </div>
-            <div id="card5" class="cards">
-                <img src="../assests/weddingCake.webp" alt="">
-                <p>Wedding Cakes</p>
-            </div>
-            <div id="card6" class="cards">
-                <img src="../assests/chocoCupcake.webp" alt="">
-                <p>Cupcakes</p>
+            <div class="d-flex align-items-center">
+                <div class="flexing">
+                    <div>
+                        <h3><b>Authentic Recipe</b></h3>
+                        <p>Our products are based on traditional home-style recipes using fresh ingredient.</p>
+                    </div>
+                    <div>
+                        <h3><b>Committed to Quality</b></h3>
+                        <p>From our kitchen operations to our service, we always prioritize quality.</p>
+                    </div>
+                </div>
+                <div class="flexing">
+                    <img src="assests/cake_drawing.png" alt="">
+                </div>
+                <div class="flexing">
+                    <div>
+                        <h3><b>Baked with Love</b></h3>
+                        <p>Our passion for baking is poured into every recipe.</p>
+                    </div>
+                    <div>
+                        <h3><b>Honestly Priced</b></h3>
+                        <p>We constantly strive to  offer best products at the right price.</p>
+                    </div>
+                </div>
             </div>
 
-    </div>
-    <footer>
-        <div class="foot-note">
-            <b><p>Get to Know US</p></b>
-            <ul class="list1" id="" type="none">
-                <li><i class="fa-solid fa-circle-info"></i> About</li>
-                <li><i class="fa-solid fa-briefcase"></i> Careers</li>
-                <li><i class="fa-solid fa-blog"></i> Blogs</li>
-            </ul>
         </div>
-        <div class="foot-note">
-            <b><p>Connect with US</p></b>
-            <ul class="list2" id="" type="none">
-                <li><i class="fa-brands fa-facebook"></i> Facebook</li>
-                <li><i class="fa-brands fa-instagram"></i> Instagram</li>
-                <li><i class="fa-brands fa-square-x-twitter"></i> Twitter</li>
-            </ul>
+
+        <div class="product" id="products-section">
+            <div class="" style="text-align: center; color: white; margin-bottom: 10px;">
+                <h3>------Product Categories!!!--------</h3>
+            </div>
+            <div class="row g-4">
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#newsspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/pastry_home2.png" alt="">
+                        <p>What's New</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#combosspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/combo.jpe" alt="">
+                        <p>Combos</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#cakesspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/cakes.jpe" alt="">
+                        <p>Cakes</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#pastriesspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/pastries.jpe" alt="">
+                        <p>Pastries</p>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#browniesspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/brownies.jpe" alt="">
+                        <p>Brownies</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#cupcakesspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/cupcakes.jpe" alt="">
+                        <p>Cupcakes & Desserts</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#sanwichspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/sandwich.jpe" alt="">
+                        <p>Sandwich & Savouries</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#croissantspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/muffins.jpe" alt="">
+                        <p>Croissant, Danishes & Muffins</p>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#teaspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/tea_cake.jpe" alt="">
+                        <p>Tea Cakes</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#chefsspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/chefs.jpe" alt="">
+                        <p>Chef's Special</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#biscuitspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/cookiess.jpe" alt="">
+                        <p>Biscuit & Cookies</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#giftingspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/gifting.jpe" alt="">
+                        <p>Gifting</p>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#breadspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/bread.jpe" alt="">
+                        <p>Bread</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#beveragesspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/beverage.jpe" alt="">
+                        <p>Beverages</p>
+                    </div>
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#add-onsspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/add-ons.jpe" alt="">
+                        <p>Cake Add-Ons</p>
+                    </div>  
+                    </a>
+                </div>
+                <div class="col col-sm-6 col-md-4 col-lg-3">
+                    <a href="new.html#chocolatesspl">
+                    <div class="product-card hover-lift">
+                        <img src="assests/chocolates.jpe" alt="">
+                        <p>Chocolates</p>
+                    </div>
+                    </a>
+                </div>
+            </div>
         </div>
-        <div class="foot-note">
-            <b><p>Customer Support</p></b>
-            <ul class="list3" id="" type="none">
-                <li><i class="fa-solid fa-message"></i> Chat</li>
-                <li><i class="fa-solid fa-phone"></i> Call</li>
-                <li><i class="fa-solid fa-envelope"></i> Email</li>
-            </ul>
+
+        <div class="contact d-flex align-items-center" id="contact-section">
+            <div class="contacts1">
+                <h3 style="padding-top: 50px;">Get In Touch</h3>
+                <div class="d-flex">
+                    <div class="icon-bg">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <p>Customer Support</p>
+                        <p>customersupport@email.com</p>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div class="icon-bg">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <p>Call Us At</p>
+                        <p>80722xxxxx</p>
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div class="icon-bg">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="icon-bg">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="contacts2">
+                <div class="slides2">
+                    <div class="review">
+                        <h3>Absolutely Delightful!</h3>
+                        <p>The cake was fresh and delicious!</p>
+                        <p>-Priya</p>
+                    </div>
+                    <div class="review">
+                        <h3>Absolutely Delightful!</h3>
+                        <p>The cake was fresh and delicious!</p>
+                        <p>-Priya</p>
+                    </div>
+                    <div class="review">
+                        <h3>Beautiful</h3>
+                        <p>Best bakery I haver seen.</p>
+                        <p>-Priya</p>
+                    </div>
+                </div>
+            </div>
         </div>
-        
-    </footer>
+    </section>
 </body>
 </html>
