@@ -3,299 +3,285 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- font awesome link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-    <!-- getbootstrap link -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
-
-    <link rel="stylesheet" href="index.css">
     <title>Maison de Pastry</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="glass.css">
 </head>
 <body>
     <header>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
         <div class="header-offer">
-            <span class="p1"><b>Upto 200rs off</b> on the First Order. T&C Apply</span>
-            <span class="p2"><i class="fa-solid fa-location-dot"></i>Our Stores</span>
-            <span class="p3"><i class="fa-solid fa-phone"></i><a href="tel:+9180722xxxxx">80722xxxxx</a></span>
+            <span class="p1"><b>Upto 200rs off</b> on the First Order. T&amp;C Apply</span>
+            <div class="offer-right">
+                <span class="p2"><i class="fa-solid fa-location-dot"></i>Our Stores</span>
+                <span class="p3"><i class="fa-solid fa-phone"></i><a href="tel:+9180722xxxxx">80722xxxxx</a></span>
+            </div>
         </div>
-        <div class="d-flex justify-content-evenly align-items-center previous-nav">
-            <a href="#"><img src="assests/logocolor.png" alt=""></a>
-            <div><input type="search" class="search-bar"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <div class="previous-nav">
+            <a class="brand-logo" href="#home-section" aria-label="Maison de Pastry - top"><img src="assests/logocolor.png" alt="Maison de Pastry"></a>
+            <div class="search-wrap"><input type="search" class="search-bar" placeholder="Search" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></div>
             <div class="delivery-type">
-                <span><button><i class="fa-solid fa-location-dot"></i>Deliver to</button></span>
-                <span><button>Order Type</button></span>
+                <button class="pill" type="button"><i class="fa-solid fa-location-dot"></i>Deliver to</button>
+                <button class="pill" type="button">Order Type</button>
             </div>
             <div class="previous-nav2">
-                <a href="login.html"><button><i class="fa-solid fa-user"></i> Login</button></a>
-                <button><i class="fa-solid fa-cart-shopping"></i> Cart</button>
+                <a class="pill" href="login.html"><i class="fa-solid fa-user"></i><span class="label">Login</span></a>
+                <button class="pill" type="button" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i><span class="label">Cart</span></button>
             </div>
+            <label class="hamburger" for="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></label>
         </div>
-        
-        <div class="nav-overflow" data-bs-toggle="nav-overflow" data-bs-collapse-below="md" id="navbar-example2">
-            <ul class="nav nav-underline">
-                <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#home-section">Home</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#about-section">About Us</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#products-section">Products</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#contact-section">Contact</a>
-                </li>
+
+        <div class="site-nav" id="navbar-example2">
+            <ul class="site-links">
+                <li><a class="nav-link site-link" href="#home-section">Home</a></li>
+                <li><a class="nav-link site-link" href="#about-section">About Us</a></li>
+                <li><a class="nav-link site-link" href="#products-section">Products</a></li>
+                <li><a class="nav-link site-link" href="#contact-section">Contact</a></li>
+                <li><a class="nav-link site-link" href="new.html">Menu</a></li>
             </ul>
         </div>
-    
-
     </header>
 
-    <section data-bs-spy="scroll" data-bs-target="#navbar-example2">
-        <div class="home" id="home-section">
+    <main data-bs-spy="scroll" data-bs-target="#navbar-example2">
+        <section class="home" id="home-section">
             <div class="slides">
-                <img src="assests/home2.png" class="slide active">
-                <img src="assests/pastry_home1.png" class="slide">
-                <img src="assests/tiramisu_home.png" class="slide">
+                <img src="assests/home2.png" alt="">
+                <img src="assests/pastry_home1.png" alt="">
+                <img src="assests/tiramisu_home.png" alt="">
             </div>
-        </div>
+        </section>
 
-        <div class="about" id="about-section">
-            <div class="">
-                <h3>------Freshly Baked!!!--------</h3>
-            </div>
-            <div class="d-flex align-items-center">
+        <section class="about" id="about-section">
+            <h2 class="section-title"><span>Freshly Baked</span></h2>
+            <div class="about-grid">
                 <div class="flexing">
-                    <div>
-                        <h3><b>Authentic Recipe</b></h3>
-                        <p>Our products are based on traditional home-style recipes using fresh ingredient.</p>
+                    <div class="feature">
+                        <div class="ico"><i class="fa-solid fa-book-open"></i></div>
+                        <h3>Authentic Recipe</h3>
+                        <p>Our products are based on traditional home-style recipes using fresh ingredients.</p>
                     </div>
-                    <div>
-                        <h3><b>Committed to Quality</b></h3>
+                    <div class="feature">
+                        <div class="ico"><i class="fa-solid fa-award"></i></div>
+                        <h3>Committed to Quality</h3>
                         <p>From our kitchen operations to our service, we always prioritize quality.</p>
                     </div>
                 </div>
-                <div class="flexing">
-                    <img src="assests/cake_drawing.png" alt="">
+                <div class="about-art">
+                    <img src="assests/cake_drawing.png" alt="Cake illustration">
                 </div>
                 <div class="flexing">
-                    <div>
-                        <h3><b>Baked with Love</b></h3>
+                    <div class="feature">
+                        <div class="ico"><i class="fa-solid fa-heart"></i></div>
+                        <h3>Baked with Love</h3>
                         <p>Our passion for baking is poured into every recipe.</p>
                     </div>
-                    <div>
-                        <h3><b>Honestly Priced</b></h3>
-                        <p>We constantly strive to  offer best products at the right price.</p>
+                    <div class="feature">
+                        <div class="ico"><i class="fa-solid fa-tag"></i></div>
+                        <h3>Honestly Priced</h3>
+                        <p>We constantly strive to offer the best products at the right price.</p>
                     </div>
                 </div>
             </div>
+        </section>
 
-        </div>
-
-        <div class="product" id="products-section">
-            <div class="" style="text-align: center; color: white; margin-bottom: 10px;">
-                <h3>------Product Categories!!!--------</h3>
-            </div>
-            <div class="row g-4">
-                <div class="col col-sm-6 col-md-4 col-lg-3">
-                    <a href="new.html#newsspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/pastry_home2.png" alt="">
-                        <p>What's New</p>
-                    </div>
+        <section class="product" id="products-section">
+            <h2 class="section-title"><span>Product Categories</span></h2>
+            <div class="row">
+                <div class="col">
+                    <a href="new.html#newspl">
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/pastry_home2.png" alt="" loading="lazy"></div>
+                            <p>What's New <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#combosspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/combo.jpe" alt="">
-                        <p>Combos</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/combo.jpe" alt="" loading="lazy"></div>
+                            <p>Combos <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#cakesspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/cakes.jpe" alt="">
-                        <p>Cakes</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/cakes.jpe" alt="" loading="lazy"></div>
+                            <p>Cakes <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#pastriesspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/pastries.jpe" alt="">
-                        <p>Pastries</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/pastries.jpe" alt="" loading="lazy"></div>
+                            <p>Pastries <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
             </div>
-
-            <div class="row g-4">
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+            <div class="row">
+                <div class="col">
                     <a href="new.html#browniesspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/brownies.jpe" alt="">
-                        <p>Brownies</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/brownies.jpe" alt="" loading="lazy"></div>
+                            <p>Brownies <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#cupcakesspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/cupcakes.jpe" alt="">
-                        <p>Cupcakes & Desserts</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/cupcakes.jpe" alt="" loading="lazy"></div>
+                            <p>Cupcakes &amp; Desserts <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
-                    <a href="new.html#sanwichspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/sandwich.jpe" alt="">
-                        <p>Sandwich & Savouries</p>
-                    </div>
+                <div class="col">
+                    <a href="new.html#sandwichspl">
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/sandwich.jpe" alt="" loading="lazy"></div>
+                            <p>Sandwich &amp; Savouries <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#croissantspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/muffins.jpe" alt="">
-                        <p>Croissant, Danishes & Muffins</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/muffins.jpe" alt="" loading="lazy"></div>
+                            <p>Croissant, Danishes &amp; Muffins <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
             </div>
-
-            <div class="row g-4">
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+            <div class="row">
+                <div class="col">
                     <a href="new.html#teaspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/tea_cake.jpe" alt="">
-                        <p>Tea Cakes</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/tea_cake.jpe" alt="" loading="lazy"></div>
+                            <p>Tea Cakes <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#chefsspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/chefs.jpe" alt="">
-                        <p>Chef's Special</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/chefs.jpe" alt="" loading="lazy"></div>
+                            <p>Chef's Special <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#biscuitspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/cookiess.jpe" alt="">
-                        <p>Biscuit & Cookies</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/cookiess.jpe" alt="" loading="lazy"></div>
+                            <p>Biscuit &amp; Cookies <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#giftingspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/gifting.jpe" alt="">
-                        <p>Gifting</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/gifting.jpe" alt="" loading="lazy"></div>
+                            <p>Gifting <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
             </div>
-
-            <div class="row g-4">
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+            <div class="row">
+                <div class="col">
                     <a href="new.html#breadspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/bread.jpe" alt="">
-                        <p>Bread</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/bread.jpe" alt="" loading="lazy"></div>
+                            <p>Bread <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#beveragesspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/beverage.jpe" alt="">
-                        <p>Beverages</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/beverage.jpe" alt="" loading="lazy"></div>
+                            <p>Beverages <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#add-onsspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/add-ons.jpe" alt="">
-                        <p>Cake Add-Ons</p>
-                    </div>  
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/add-ons.jpe" alt="" loading="lazy"></div>
+                            <p>Cake Add-Ons <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
-                <div class="col col-sm-6 col-md-4 col-lg-3">
+                <div class="col">
                     <a href="new.html#chocolatesspl">
-                    <div class="product-card hover-lift">
-                        <img src="assests/chocolates.jpe" alt="">
-                        <p>Chocolates</p>
-                    </div>
+                        <div class="product-card">
+                            <div class="thumb"><img src="assests/chocolates.jpe" alt="" loading="lazy"></div>
+                            <p>Chocolates <i class="fa-solid fa-arrow-right arrow"></i></p>
+                        </div>
                     </a>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="contact d-flex align-items-center" id="contact-section">
-            <div class="contacts1">
-                <h3 style="padding-top: 50px;">Get In Touch</h3>
-                <div class="d-flex">
-                    <div class="icon-bg">
-                        <i class="fa-solid fa-envelope"></i>
+        <section class="contact-wrap" id="contact-section">
+            <h2 class="section-title"><span>Contact Us</span></h2>
+            <div class="contact">
+                <div class="contacts1">
+                    <h3>Get In Touch</h3>
+                    <div class="d-flex">
+                        <div class="icon-bg"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <p>Customer Support</p>
+                            <p>customersupport@email.com</p>
+                        </div>
                     </div>
-                    <div>
-                        <p>Customer Support</p>
-                        <p>customersupport@email.com</p>
+                    <div class="d-flex">
+                        <div class="icon-bg"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <p>Call Us At</p>
+                            <p>80722xxxxx</p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div class="icon-bg"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="icon-bg"><i class="fa-brands fa-facebook"></i></div>
                     </div>
                 </div>
-                <div class="d-flex">
-                    <div class="icon-bg">
-                        <i class="fa-solid fa-phone"></i>
-                    </div>
-                    <div>
-                        <p>Call Us At</p>
-                        <p>80722xxxxx</p>
-                    </div>
-                </div>
-                <div class="d-flex">
-                    <div class="icon-bg">
-                        <i class="fa-brands fa-instagram"></i>
-                    </div>
-                    <div class="icon-bg">
-                        <i class="fa-brands fa-facebook"></i>
+                <div class="contacts2">
+                    <div class="slides2">
+                        <div class="review">
+                            <h3>Absolutely Delightful!</h3>
+                            <p>The cake was fresh and delicious!</p>
+                            <p>-Priya</p>
+                        </div>
+                        <div class="review">
+                            <h3>Absolutely Delightful!</h3>
+                            <p>The cake was fresh and delicious!</p>
+                            <p>-Priya</p>
+                        </div>
+                        <div class="review">
+                            <h3>Beautiful</h3>
+                            <p>Best bakery I have ever seen.</p>
+                            <p>-Priya</p>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="contacts2">
-                <div class="slides2">
-                    <div class="review">
-                        <h3>Absolutely Delightful!</h3>
-                        <p>The cake was fresh and delicious!</p>
-                        <p>-Priya</p>
-                    </div>
-                    <div class="review">
-                        <h3>Absolutely Delightful!</h3>
-                        <p>The cake was fresh and delicious!</p>
-                        <p>-Priya</p>
-                    </div>
-                    <div class="review">
-                        <h3>Beautiful</h3>
-                        <p>Best bakery I haver seen.</p>
-                        <p>-Priya</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <footer class="d-flex justify-content-center align-items-center" style="border-top: 3px solid var(--accent-secondary); color: white; text-align: center;">
-        <span class="col-3">Maison de Pastry</span>
-        <span class="col-6"><i class="fa-regular fa-copyright"></i>Crafted with precision.</span>
-        <span class="col-3"></span>
+    <footer class="site-footer">
+        <span class="brand">Maison de Pastry</span>
+        <span><i class="fa-regular fa-copyright"></i>Crafted with precision.</span>
     </footer>
 </body>
 </html>

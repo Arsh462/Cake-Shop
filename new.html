@@ -3,140 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Maison de Pastry</title>
 
-    <!-- font awesome link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-    <!-- getbootstrap link -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
-
     <link rel="stylesheet" href="new.css">
-
-    <title>Maison de Pastry</title>
+    <link rel="stylesheet" href="glass.css">
 </head>
 <body>
-    <header style="border-bottom: 3px solid var(--accent-secondary);">
-        <div class="d-flex justify-content-evenly align-items-center previous-nav">
-            <a href="index.html"><img src="assests/logocolor.png" alt=""></a>
-            <div><input type="search" class="search-bar"><i class="fa-solid fa-magnifying-glass"></i></div>
-            <div></div>
-            <div></div>
-            <div></div>
+    <header>
+        <div class="previous-nav">
+            <a class="brand-logo" href="index.html" aria-label="Maison de Pastry - home"><img src="assests/logocolor.png" alt="Maison de Pastry"></a>
+            <div class="search-wrap"><input type="search" class="search-bar" placeholder="Search" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></div>
             <div class="previous-nav2">
-                <button><a href="login.html"><i class="fa-solid fa-user"></i> Login</a></button>
-                <button><i class="fa-solid fa-cart-shopping"></i> Cart</button>
+                <a class="pill" href="login.html"><i class="fa-solid fa-user"></i><span class="label">Login</span></a>
+                <button class="pill" type="button" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i><span class="label">Cart</span></button>
             </div>
         </div>
     </header>
 
-    <section class="d-flex">
+    <section class="menu-layout">
         <div class="nav-border" id="navbar-example2">
-            <nav class="nav flex-column">
-                <a class="nav-link" aria-current="page" href="#newspl">What's New</a>
-                <a class="nav-link" href="#combosspl">Combos</a>
-                <a class="nav-link" href="#cakesspl">Cakes</a>
-                <a class="nav-link" href="#pastriesspl">Pastries</a>
-                <a class="nav-link" href="#browniesspl">Brownies</a>
-                <a class="nav-link" href="#cupcakesspl">Cupcakes & Desserts</a>
-                <a class="nav-link" href="#sandwichspl">Sandwich & Savouries</a>
-                <a class="nav-link" href="#croissantspl">Croissant, Danishes & Muffins</a>
-                <a class="nav-link" href="#teaspl">Tea Cakes</a>
-                <a class="nav-link" href="#chefsspl">Chef's Special</a>
-                <a class="nav-link" href="#biscuitspl">Biscuit & Cookies</a>
-                <a class="nav-link" href="#giftingspl">Gifting</a>
-                <a class="nav-link" href="#breadspl">Bread</a>
-                <a class="nav-link" href="#beveragesspl">Beverages</a>
-                <a class="nav-link" href="#add-onsspl">Cake Add-ons</a>
-                <a class="nav-link" href="#chocolatesspl">Chocolates</a>
+            <nav class="side-nav">
+                <a class="nav-link side-link" href="#newspl">What's New</a>
+                <a class="nav-link side-link" href="#combosspl">Combos</a>
+                <a class="nav-link side-link" href="#cakesspl">Cakes</a>
+                <a class="nav-link side-link" href="#pastriesspl">Pastries</a>
+                <a class="nav-link side-link" href="#browniesspl">Brownies</a>
+                <a class="nav-link side-link" href="#cupcakesspl">Cupcakes & Desserts</a>
+                <a class="nav-link side-link" href="#sandwichspl">Sandwich & Savouries</a>
+                <a class="nav-link side-link" href="#croissantspl">Croissant, Danishes & Muffins</a>
+                <a class="nav-link side-link" href="#teaspl">Tea Cakes</a>
+                <a class="nav-link side-link" href="#chefsspl">Chef's Special</a>
+                <a class="nav-link side-link" href="#biscuitspl">Biscuit & Cookies</a>
+                <a class="nav-link side-link" href="#giftingspl">Gifting</a>
+                <a class="nav-link side-link" href="#breadspl">Bread</a>
+                <a class="nav-link side-link" href="#beveragesspl">Beverages</a>
+                <a class="nav-link side-link" href="#add-onsspl">Cake Add-ons</a>
+                <a class="nav-link side-link" href="#chocolatesspl">Chocolates</a>
             </nav>
         </div>
-        <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-top-margin="100px">
+        <div class="menu-main" data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-top-margin="100px">
+            <div class="menu-hero">
+                <span class="eyebrow">Maison de Pastry</span>
+                <h1>Our Menu</h1>
+                <p>Cakes, pastries, brownies and more, baked from home-style recipes.</p>
+                <div class="menu-legend">
+                    <span class="diet diet--static diet--veg" role="img" aria-label="Vegetarian"></span>
+                    <span class="diet diet--static diet--non-veg" role="img" aria-label="Contains egg or meat"></span>
+                </div>
+            </div>
             <div class="new" id="newspl">
-                <h3 style="margin-top: 100px; color: white; padding-left: 20px;">What's New</h3>
+                <h3 class="menu-title">What's New</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Christmas Special Rum Infused Plum Cake[250gms]</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 bg-image"><button class="add">ADD +</button></div>
+                                <div class="w-30 bg-image"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Christmas Special Plum Cake[250gms]</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 bg-image"><button class="add">ADD +</button></div>
+                                <div class="w-30 bg-image"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Christmas Special Eggless Plum Cake[250gms]</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 bg-image"><button class="add">ADD +</button></div>
+                                <div class="w-30 bg-image"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="combosspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Combos</h3>
+                <h3 class="menu-title">Combos</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Pastry + Brownie</p>
                                     <p>Rs. 220</p>
                                 </div>
-                                <div class="w-30 combos"><button class="add">Create Combo</button></div>
+                                <div class="w-30 combos"><button class="add" type="button">Create Combo</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Veg Sandwich/Savoury + Beverage</p>
                                     <p>Rs. 80</p>
                                 </div>
-                                <div class="w-30 combos"><button class="add">Create Combo</button></div>
+                                <div class="w-30 combos"><button class="add" type="button">Create Combo</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Pastry + Beverage</p>
                                     <p>Rs. 200</p>
                                 </div>
-                                <div class="w-30 combos"><button class="add">ADD +</button></div>
+                                <div class="w-30 combos"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Non-Veg Sandwich/Savoury + Beverage</p>
                                     <p>Rs. 150</p>
                                 </div>
-                                <div class="w-30 combos"><button class="add">Create Combo</button></div>
+                                <div class="w-30 combos"><button class="add" type="button">Create Combo</button></div>
                             </div>
                         </div>
                     </div>
@@ -144,90 +149,89 @@
             </div>
 
             <div class="new" id="cakesspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Cakes</h3>
+                <h3 class="menu-title">Cakes</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocolate Cake[250gms]</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 chocolate-cake"><button class="add">ADD +</button></div>
+                                <div class="w-30 chocolate-cake"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Biscoff Cake[250gms]</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 biscoff-cake"><button class="add">ADD +</button></div>
+                                <div class="w-30 biscoff-cake"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Truffle Chocolate Cake[250gms]</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 truffle-cake"><button class="add">ADD +</button></div>
+                                <div class="w-30 truffle-cake"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="pastriesspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Pastries</h3>
+                <h3 class="menu-title">Pastries</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Black Forest Pastry</p>
                                     <p>Rs. 100</p>
                                 </div>
-                                <div class="w-30 black-forest"><button class="add">ADD +</button></div>
+                                <div class="w-30 black-forest"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Eggless Black Forest Pastry</p>
                                     <p>Rs. 120</p>
                                 </div>
-                                <div class="w-30 black-forest"><button class="add">ADD +</button></div>
+                                <div class="w-30 black-forest"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Dark Chocolate Truffle Pastry</p>
                                     <p>Rs. 100</p>
                                 </div>
-                                <div class="w-30 truffle-pastry"><button class="add">ADD +</button></div>
+                                <div class="w-30 truffle-pastry"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Eggless Dark Chocolate Truffle Pastry</p>
                                     <p>Rs. 130</p>
                                 </div>
-                                <div class="w-30 truffle-pastry"><button class="add">ADD +</button></div>
+                                <div class="w-30 truffle-pastry"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
@@ -235,90 +239,89 @@
             </div>
 
             <div class="new" id="browniesspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Brownies</h3>
+                <h3 class="menu-title">Brownies</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Eggless Cookie Brownie</p>
                                     <p>Rs. 70</p>
                                 </div>
-                                <div class="w-30 cookie-brownie"><button class="add">ADD +</button></div>
+                                <div class="w-30 cookie-brownie"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocochip Brownie</p>
                                     <p>Rs. 100</p>
                                 </div>
-                                <div class="w-30 brownie"><button class="add">ADD +</button></div>
+                                <div class="w-30 brownie"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Brownie Bites</p>
                                     <p>Rs. 200</p>
                                 </div>
-                                <div class="w-30 brownie-bites"><button class="add">ADD +</button></div>
+                                <div class="w-30 brownie-bites"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="cupcakesspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Cupcakes & Desserts</h3>
+                <h3 class="menu-title">Cupcakes & Desserts</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Choco Cupcake</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 choco-cupcakes"><button class="add">ADD +</button></div>
+                                <div class="w-30 choco-cupcakes"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocochip Cupcakes</p>
                                     <p>Rs. 60</p>
                                 </div>
-                                <div class="w-30 cupcakes"><button class="add">ADD +</button></div>
+                                <div class="w-30 cupcakes"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Vanilla Cupcake</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 vanilla"><button class="add">ADD +</button></div>
+                                <div class="w-30 vanilla"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Assorted Cupcakes [5 piece]</p>
                                     <p>Rs. 200</p>
                                 </div>
-                                <div class="w-30 assorted"><button class="add">ADD +</button></div>
+                                <div class="w-30 assorted"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
@@ -326,150 +329,147 @@
             </div>
 
             <div class="new" id="sandwichspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Sandwich & Savouries</h3>
+                <h3 class="menu-title">Sandwich & Savouries</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop non-veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--non-veg" role="img" aria-label="Non-vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Non Veg Sandwich</p>
                                     <p>Rs. 100</p>
                                 </div>
-                                <div class="w-30 sandwiches"><button class="add">ADD +</button></div>
+                                <div class="w-30 sandwiches"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Veg Sandwich</p>
                                     <p>Rs. 80</p>
                                 </div>
-                                <div class="w-30 sandwiches"><button class="add">ADD +</button></div>
+                                <div class="w-30 sandwiches"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Paneer Sandwich</p>
                                     <p>Rs. 100</p>
                                 </div>
-                                <div class="w-30 sandwiches"><button class="add">ADD +</button></div>
+                                <div class="w-30 sandwiches"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="croissantspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Croissant, Danishes & Muffins</h3>
+                <h3 class="menu-title">Croissant, Danishes & Muffins</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Butter Croissant</p>
                                     <p>Rs. 150</p>
                                 </div>
-                                <div class="w-30 croissant"><button class="add">ADD +</button></div>
+                                <div class="w-30 croissant"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Choco Muffin</p>
                                     <p>Rs. 60</p>
                                 </div>
-                                <div class="w-30 muffin"><button class="add">ADD +</button></div>
+                                <div class="w-30 muffin"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Assorted Danishes [6 piece]</p>
                                     <p>Rs. 300</p>
                                 </div>
-                                <div class="w-30 danish"><button class="add">ADD +</button></div>
+                                <div class="w-30 danish"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="teaspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Tea Cakes</h3>
+                <h3 class="menu-title">Tea Cakes</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Banana Cake[250gms]</p>
                                     <p>Rs. 300</p>
                                 </div>
-                                <div class="w-30 banana"><button class="add">ADD +</button></div>
+                                <div class="w-30 banana"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Pound Cake[250gms]</p>
                                     <p>Rs. 300</p>
                                 </div>
-                                <div class="w-30 pound"><button class="add">ADD +</button></div>
+                                <div class="w-30 pound"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Mawa Cake[250gms]</p>
                                     <p>Rs. 200</p>
                                 </div>
-                                <div class="w-30 mawa"><button class="add">ADD +</button></div>
+                                <div class="w-30 mawa"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="chefsspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Chef's Special</h3>
+                <h3 class="menu-title">Chef's Special</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocolate Capybara</p>
                                     <p>Rs. 300</p>
                                 </div>
-                                <div class="w-30 capybara"><button class="add">ADD +</button></div>
+                                <div class="w-30 capybara"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Fruit Cake[250gms]</p>
                                     <p>Rs. 400</p>
                                 </div>
-                                <div class="w-30 fruit"><button class="add">ADD +</button></div>
+                                <div class="w-30 fruit"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
@@ -477,67 +477,66 @@
             </div>
 
             <div class="new" id="biscuitspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Biscuit & Cookies</h3>
+                <h3 class="menu-title">Biscuit & Cookies</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocochip Cookies</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 chococookie"><button class="add">ADD +</button></div>
+                                <div class="w-30 chococookie"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Jam Biscuits [250gm]</p>
                                     <p>Rs. 150</p>
                                 </div>
-                                <div class="w-30 jam-cookie"><button class="add">ADD +</button></div>
+                                <div class="w-30 jam-cookie"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Assorted Cookies[250gms]</p>
                                     <p>Rs. 200</p>
                                 </div>
-                                <div class="w-30 assorted-cookie"><button class="add">ADD +</button></div>
+                                <div class="w-30 assorted-cookie"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
             <div class="new" id="giftingspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Gifting</h3>
+                <h3 class="menu-title">Gifting</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Brownie Hamper [6 piece]</p>
                                     <p>Rs. 300</p>
                                 </div>
-                                <div class="w-30 brownie-hamper"><button class="add">ADD +</button></div>
+                                <div class="w-30 brownie-hamper"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocolate Bouquet</p>
                                     <p>Rs. 500</p>
                                 </div>
-                                <div class="w-30 bouquet"><button class="add">ADD +</button></div>
+                                <div class="w-30 bouquet"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
@@ -545,169 +544,170 @@
             </div>
 
             <div class="new" id="breadspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Bread</h3>
+                <h3 class="menu-title">Bread</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Banana Bread Loaf[250gms]</p>
                                     <p>Rs. 300</p>
                                 </div>
-                                <div class="w-30 banana"><button class="add">ADD +</button></div>
+                                <div class="w-30 banana"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>White Bread[250gms]</p>
                                     <p>Rs. 60</p>
                                 </div>
-                                <div class="w-30 bread"><button class="add">ADD +</button></div>
+                                <div class="w-30 bread"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Wheat bread[250gms]</p>
                                     <p>Rs. 70</p>
                                 </div>
-                                <div class="w-30 wheat-bread"><button class="add">ADD +</button></div>
+                                <div class="w-30 wheat-bread"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="beveragesspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Beverages</h3>
+                <h3 class="menu-title">Beverages</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Rose Milk</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 rose"><button class="add">ADD +</button></div>
+                                <div class="w-30 rose"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Badam Milk</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 badam"><button class="add">ADD +</button></div>
+                                <div class="w-30 badam"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Chocolate Milkshake</p>
                                     <p>Rs. 70</p>
                                 </div>
-                                <div class="w-30 choco-milk"><button class="add">ADD +</button></div>
+                                <div class="w-30 choco-milk"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="add-onsspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Cake Add-Ons</h3>
+                <h3 class="menu-title">Cake Add-Ons</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Happy Birthday Topper</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 topper1"><button class="add">ADD +</button></div>
+                                <div class="w-30 topper1"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Wedding Anniversary Topper</p>
                                     <p>Rs. 50</p>
                                 </div>
-                                <div class="w-30 topper2"><button class="add">ADD +</button></div>
+                                <div class="w-30 topper2"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Small Candles</p>
                                     <p>Rs. 20</p>
                                 </div>
-                                <div class="w-30 candles"><button class="add">ADD +</button></div>
+                                <div class="w-30 candles"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
 
             <div class="new" id="chocolatesspl">
-                <h3 style="margin-top: 50px; color: white; padding-left: 20px;">Chocolates</h3>
+                <h3 class="menu-title">Chocolates</h3>
                 <div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Milk Chocolate[100gm]</p>
                                     <p>Rs. 150</p>
                                 </div>
-                                <div class="w-30 milk"><button class="add">ADD +</button></div>
+                                <div class="w-30 milk"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>Dark Chocolate[100gm]</p>
                                     <p>Rs. 150</p>
                                 </div>
-                                <div class="w-30 black"><button class="add">ADD +</button></div>
+                                <div class="w-30 black"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
                     </div>
-                    <div class="row g-4">
-                        <div class="col col-md-12 col-lg-6 itemss">
-                            <i class="fa-solid fa-circle-stop veg"></i>
+                    <div class="row">
+                        <div class="itemss">
+                            <span class="diet diet--veg" role="img" aria-label="Vegetarian"></span>
                             <div class="d-flex">
                                 <div class="w-70">
                                     <p>White Chocolate[100gm]</p>
                                     <p>Rs. 150</p>
                                 </div>
-                                <div class="w-30 white"><button class="add">ADD +</button></div>
+                                <div class="w-30 white"><button class="add" type="button">ADD +</button></div>
                             </div>
                         </div>
-                        <div class="col col-md-12 col-lg-6 invi-itemss"></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <footer class="site-footer">
+        <span class="brand">Maison de Pastry</span>
+        <span><i class="fa-regular fa-copyright"></i>Crafted with precision.</span>
+    </footer>
 </body>
 </html>
